@@ -1,0 +1,60 @@
+#container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.calculator {
+    background-color: gray;
+    width: 300px;
+    height: 300px;
+    border-style: none;
+    border-radius: 0;
+}
+.display {
+    background-color: gray;
+    width: 290px;
+    border-style: none;
+    height: 45px;
+    color: white;
+    font-size: 30px;
+    font-family:   Arial, sans-serif;
+    text-align: right;
+
+}
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.buttons input {
+    width: 75px;
+    height: 50px;
+    font-size: medium;
+    color: aliceblue;
+    background-color: darkgrey;
+    border-style: none;
+
+}
+.buttons input:hover{
+    background-color: navy;
+}
+.buttons input:active {
+    background-color: black;
+}
+.buttons .equal {
+    width: 300px;
+    height: 55px;
+}
+
+
+        /*if ((buttontext != "+" || buttontext != "/" || buttontext != "*" ||
+            buttontext != "-" || buttontext != "=" || buttontext != "c"){*/
+
+
+            /* if number  > add to screen 
+if +-/* > before = num1 , sym = button , display = "button" 
+if = > before = num2 , display = num1 sym num 2
+if c > display
